@@ -1,0 +1,19 @@
+jshell :
+is used for running java opperations without creating a class and main method.
+It is a REPL tool for java. It is used for testing and debugging java code.
+It is also used for learning java. It is available in JDK 9 and later versions.*/
+
+Data type in java : 
+    for Example u have Square and rectangle you can fit rectangle in square u need to give box type as rectangle to store rectangle  */
+    data type is a container where we can store the data. The data u store in a container can only access through variable name 
+    The word it-self says vari means change the data.
+    Example: int age = 20;
+
+ Data Types
+    1. Primitive Data Types :
+    integer; float; char; boolean
+    byte, short, int, double, long; float; char:'A'; boolean
+
+
+    2. Non-Primitive Data Types : String, Arrays, Classes, Interfaces 
+
