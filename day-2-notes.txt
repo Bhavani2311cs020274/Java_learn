@@ -1,0 +1,17 @@
+=>conversion-(implicit) and casting-(explicit)
+-> use to change one data rype to another data type;
+-> implicit means it will done autlmatically
+->explicit means we need to write so Compiler can accpect it
+
+=>Operators->(arithmetic operators)
+[+,-,*,%,/]
+
+=>relation or comparison operators
+(u need to use boolean data type for relational and logical operators because they return only true or false)
+[<=,>=,==,!=]
+
+=>Logical Operators
+-> Logical operators are used to compair multiple Conditions at a time.
+->and (&&) - if both Conditions are true the the result will be true; if any one condition is false then result will be false.
+->or (||) - if any one condition is true the result will be true; if both Conditions are false then result well be false.
+->not (!) - it is used to change true to flase or false to true commanly used to reverse the result.
